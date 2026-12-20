@@ -1,0 +1,537 @@
+HTTrack3.52-0 launched on Fri, 18 Dec 2026 04:23:10 at http://www.precept.org/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(webhttrack -q -%i -w http://www.precept.org/ -O1 /Users/acvs/websites/projec3tclone -%P -N0 -s2 -p3 -D -a -K0 -c4 -%k -A100000 -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar -u1 -%s -%u -f2 -%I0 -%f )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+04:23:11	Warning: 	Moved Permanently for www.precept.org/robots.txt
+04:23:11	Warning: 	Warning moved treated for www.precept.org/robots.txt (real one is https://www.precept.org/robots.txt)
+04:23:11	Warning: 	Moved Permanently for www.precept.org/
+04:23:11	Warning: 	Redirect to a same-file alias, fetching real content: www.precept.org/ -> https://www.precept.org/
+04:23:11	Warning: 	Warning moved treated for www.precept.org/ (real one is https://www.precept.org/)
+04:23:37	Error: 	"Forbidden" (403) at link https://www.precept.org/xmlrpc.php (from https://www.precept.org/)
+04:23:37	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://www.precept.org/)
+04:25:19	Warning: 	Moved Permanently for https://www.precept.org/Give/Your-Gifts-at-Work/
+04:25:19	Warning: 	File has moved from https://www.precept.org/Give/Your-Gifts-at-Work/ to /story/
+04:25:39	Error: 	"Not Found" (404) at link https://www.precept.org/cdn-cgi/l/email-protection (from https://www.precept.org/)
+04:25:59	Error: 	"Not Found" (404) at link https://www.precept.org/survey/?tenant= (from https://storage.googleapis.com/thrio-public-prod-files/thriowidgets-1.4.1.js)
+04:25:59	Error: 	"Not Found" (404) at link https://www.precept.org/survey/assets/fonts/hndlbar.css (from https://storage.googleapis.com/thrio-public-prod-files/thriowidgets-1.4.1.js)
+04:26:00	Error: 	"Not Found" (404) at link https://www.precept.org/wp-content/themes/launchframe/dist/fonts/tiempos-fine-web-regular-italic.eot? (from https://www.precept.org/wp-content/themes/launchframe/dist/css/main.css?id=ba6486b59ad7343ebb92&ver=7.2)
+04:26:00	Error: 	"Not Found" (404) at link https://www.precept.org/wp-content/themes/launchframe/dist/fonts/tiempos-fine-web-regular-italic.woff2 (from https://www.precept.org/wp-content/themes/launchframe/dist/css/main.css?id=ba6486b59ad7343ebb92&ver=7.2)
+04:26:00	Error: 	"Not Found" (404) at link https://www.precept.org/wp-content/themes/launchframe/dist/fonts/tiempos-fine-web-regular-italic.woff (from https://www.precept.org/wp-content/themes/launchframe/dist/css/main.css?id=ba6486b59ad7343ebb92&ver=7.2)
+04:26:01	Error: 	"Not Found" (404) at link https://www.google.com/recaptcha/api2/ (from https://www.google.com/recaptcha/api.js?render=6Lerg-kUAAAAAOKHCBzpYMKugpr8WKG6fNPdhy6K&ver=7.2)
+04:26:01	Warning: 	Moved Permanently for https://www.precept.org/?p=205
+04:26:01	Warning: 	File has moved from https://www.precept.org/?p=205 to https://www.precept.org/study/
+04:26:19	Warning: 	Moved Permanently for https://www.precept.org/access/precept-bible-study-method/
+04:26:19	Warning: 	File has moved from https://www.precept.org/access/precept-bible-study-method/ to https://www.precept.org/free-study-resources/precept-bible-study-method/
+04:26:23	Warning: 	Moved Permanently for https://www.precept.org/?p=1075
+04:26:23	Warning: 	File has moved from https://www.precept.org/?p=1075 to https://www.precept.org/group/find/
+04:26:32	Warning: 	Moved Permanently for https://www.precept.org/?p=6376
+04:26:32	Warning: 	File has moved from https://www.precept.org/?p=6376 to https://www.precept.org/more-community/
+04:26:56	Warning: 	Moved Permanently for https://www.precept.org/?p=189
+04:26:56	Warning: 	File has moved from https://www.precept.org/?p=189 to https://www.precept.org/leaders/
+04:27:10	Warning: 	Moved Permanently for https://www.precept.org/?p=1184
+04:27:10	Warning: 	File has moved from https://www.precept.org/?p=1184 to https://www.precept.org/leaders/leader-training/
+04:27:11	Warning: 	Moved Permanently for https://www.precept.org/?p=5812
+04:27:11	Warning: 	File has moved from https://www.precept.org/?p=5812 to https://www.precept.org/study/precept-bible-study-method/
+04:28:55	Warning: 	Moved Permanently for https://www.precept.org/?p=434
+04:28:55	Warning: 	File has moved from https://www.precept.org/?p=434 to https://www.precept.org/events/
+04:28:59	Warning: 	Moved Permanently for https://www.precept.org/?p=8792
+04:28:59	Warning: 	File has moved from https://www.precept.org/?p=8792 to https://www.precept.org/free-study-resources/precept-bible-study-method/how-to-interpret-the-bible-in-context/
+04:28:59	Warning: 	Moved Permanently for https://www.precept.org/?p=633
+04:28:59	Warning: 	File has moved from https://www.precept.org/?p=633 to https://www.precept.org/about/
+04:29:22	Warning: 	Moved Permanently for https://www.precept.org/?p=8821
+04:29:22	Warning: 	File has moved from https://www.precept.org/?p=8821 to https://www.precept.org/podcast/advent-the-promise-of-jesus-luke-126-38-s9-e3/
+04:29:29	Info: 	Retry after error 500 (Internal Server Error) at link https://www.precept.org/wp-json/wp/v2/posts/8513 (from https://www.precept.org/2026/12/why-prayer-is-indispensable-to-bible-study/)
+04:29:30	Warning: 	Moved Permanently for https://www.precept.org/?p=8513
+04:29:30	Warning: 	File has moved from https://www.precept.org/?p=8513 to https://www.precept.org/2026/12/why-prayer-is-indispensable-to-bible-study/
+04:29:33	Info: 	Retry after error 500 (Internal Server Error) at link https://www.precept.org/wp-json/wp/v2/posts/8367 (from https://www.precept.org/2026/10/how-to-prepare-your-heart-for-advent-through-scripture/)
+04:29:34	Warning: 	Moved Permanently for https://www.precept.org/?p=8367
+04:29:34	Warning: 	File has moved from https://www.precept.org/?p=8367 to https://www.precept.org/2026/10/how-to-prepare-your-heart-for-advent-through-scripture/
+04:29:37	Warning: 	Moved Permanently for https://www.precept.org/?p=8293
+04:29:37	Warning: 	File has moved from https://www.precept.org/?p=8293 to https://www.precept.org/2026/10/cultivating-rhythms-of-devotion-in-everyday-life/
+04:29:37	Warning: 	Moved Permanently for https://www.precept.org/?p=1951
+04:29:37	Warning: 	File has moved from https://www.precept.org/?p=1951 to https://www.precept.org/updates/
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=3925
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=3925 to https://www.precept.org/contact/
+04:29:47	Warning: 	Link https://www.precept.org/contact/thank-you/ not scanned (follow robots meta tag)
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=340
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=340 to https://www.precept.org/give/
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=1445
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=1445 to https://www.precept.org/careers/
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=959
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=959 to https://www.precept.org/pray-for-us/
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=939
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=939 to https://www.precept.org/terms-of-use/
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=1397
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=1397 to https://www.precept.org/privacy-policy/
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=1461
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=1461 to https://www.precept.org/copy-permission-policy/
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=1465
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=1465 to https://www.precept.org/state-nonprofit-disclosures/
+04:29:47	Warning: 	Link https://www.precept.org/metrics/ not scanned (follow robots meta tag)
+04:29:47	Error: 	"Not Found" (404) at link https://www.precept.org/dist/images/map-group-pin.png (from https://www.precept.org/wp-content/themes/launchframe/dist/js/main.js?id=9aadb7964e2967734ad1&ver=7.2)
+04:29:47	Error: 	"Not Found" (404) at link https://www.precept.org/Map.prototype.set (from https://www.precept.org/wp-content/themes/launchframe/dist/js/main.js?id=9aadb7964e2967734ad1&ver=7.2)
+04:29:47	Error: 	"Not Found" (404) at link https://www.precept.org/WeakMap.prototype.set (from https://www.precept.org/wp-content/themes/launchframe/dist/js/main.js?id=9aadb7964e2967734ad1&ver=7.2)
+04:29:47	Error: 	"Not Found" (404) at link https://www.precept.org/Index/Tables/ (from https://www.precept.org/wp-content/themes/launchframe/dist/js/main.js?id=9aadb7964e2967734ad1&ver=7.2)
+04:29:47	Error: 	"Not Found" (404) at link https://www.precept.org/tar.gz (from https://www.precept.org/wp-content/themes/launchframe/dist/js/main.js?id=9aadb7964e2967734ad1&ver=7.2)
+04:29:47	Error: 	"Not Found" (404) at link https://www.precept.org/video/vnd.avi (from https://www.precept.org/wp-content/themes/launchframe/dist/js/main.js?id=9aadb7964e2967734ad1&ver=7.2)
+04:29:47	Error: 	"Not Found" (404) at link https://www.precept.org/application/vnd.sketchup.skp (from https://www.precept.org/wp-content/themes/launchframe/dist/js/main.js?id=9aadb7964e2967734ad1&ver=7.2)
+04:29:47	Error: 	"Not Found" (404) at link https://www.precept.org/image/vnd.dwg (from https://www.precept.org/wp-content/themes/launchframe/dist/js/main.js?id=9aadb7964e2967734ad1&ver=7.2)
+04:29:47	Error: 	"Not Found" (404) at link https://www.google.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js (from https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js)
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=3200
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=3200 to https://www.precept.org/access/email-sign-up/
+04:29:47	Warning: 	Moved Permanently for https://www.precept.org/?p=628
+04:29:47	Warning: 	File has moved from https://www.precept.org/?p=628 to https://www.precept.org/study/study-downloads/
+04:32:02	Warning: 	Moved Permanently for https://www.precept.org/?p=1154
+04:32:02	Warning: 	File has moved from https://www.precept.org/?p=1154 to https://www.precept.org/free-study-resources/
+04:32:06	Warning: 	Moved Permanently for https://www.precept.org/free-study-resources/hope-study/
+04:32:06	Warning: 	File has moved from https://www.precept.org/free-study-resources/hope-study/ to /access/hope-study/
+04:32:13	Error: 	"Not Found" (404) at link https://www.precept.org/group/find/Node.js (from https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.7.0/dist/alpine.min.js)
+04:32:13	Warning: 	Moved Permanently for https://www.precept.org/?p=777
+04:32:13	Warning: 	File has moved from https://www.precept.org/?p=777 to https://www.precept.org/2019/04/expand-your-ministry-3-ways-to-engage-your-community/
+04:32:13	Warning: 	Moved Permanently for https://www.precept.org/group-leaders/login/
+04:32:13	Warning: 	File has moved from https://www.precept.org/group-leaders/login/ to https://www.precept.org/leaders/
+04:32:13	Warning: 	Moved Permanently for https://www.precept.org/?p=781
+04:32:13	Warning: 	File has moved from https://www.precept.org/?p=781 to https://www.precept.org/2019/01/leader-training-reflection-brandie/
+04:32:13	Warning: 	Moved Permanently for https://www.precept.org/?p=8597
+04:32:13	Warning: 	File has moved from https://www.precept.org/?p=8597 to https://www.precept.org/podcast/advent-the-promise-of-a-child-isaiah-91-7-s9-e2/
+04:32:13	Warning: 	Moved Permanently for https://www.precept.org/?p=8557
+04:32:13	Warning: 	File has moved from https://www.precept.org/?p=8557 to https://www.precept.org/podcast/advent-the-promise-begins-genesis-31-15-s9-e1/
+04:32:13	Warning: 	Moved Permanently for https://www.precept.org/?p=1148
+04:32:13	Warning: 	File has moved from https://www.precept.org/?p=1148 to https://www.precept.org/leaders/leader-kit/
+04:32:13	Warning: 	Found for https://www.precept.org/group-leaders/create-group/
+04:32:13	Warning: 	File has moved from https://www.precept.org/group-leaders/create-group/ to /group-leaders/welcome
+04:32:16	Warning: 	Moved Permanently for https://www.precept.org/?p=4038
+04:32:16	Warning: 	File has moved from https://www.precept.org/?p=4038 to https://www.precept.org/leaders/leader-training/online/
+04:32:16	Warning: 	Moved Permanently for https://www.precept.org/?p=520
+04:32:16	Warning: 	File has moved from https://www.precept.org/?p=520 to https://www.precept.org/leaders/leader-downloads/
+04:32:41	Warning: 	Moved Permanently for https://www.precept.org/?p=1053
+04:32:41	Warning: 	File has moved from https://www.precept.org/?p=1053 to https://www.precept.org/share-your-story/
+04:32:41	Warning: 	Moved Permanently for https://www.precept.org/?p=7236
+04:32:41	Warning: 	File has moved from https://www.precept.org/?p=7236 to https://www.precept.org/free-study-resources/precept-bible-study-method/
+04:33:11	Info: 	Retry after error 500 (Internal Server Error) at link https://www.precept.org/category/uncategorized/feed/ (from https://www.precept.org/category/uncategorized/)
+04:33:12	Warning: 	Moved Permanently for https://www.precept.org/?p=8208
+04:33:12	Warning: 	File has moved from https://www.precept.org/?p=8208 to https://www.precept.org/2026/09/why-study-the-bible-moving-from-duty-to-delight/
+04:33:12	Warning: 	Moved Permanently for https://www.precept.org/?p=8072
+04:33:12	Warning: 	File has moved from https://www.precept.org/?p=8072 to https://www.precept.org/2026/09/how-to-walk-by-the-spirit-freedom-in-galatians-5/
+04:33:12	Warning: 	Moved Permanently for https://www.precept.org/?p=8034
+04:33:12	Warning: 	File has moved from https://www.precept.org/?p=8034 to https://www.precept.org/2026/08/abide-in-motherhood/
+04:33:12	Warning: 	Moved Permanently for https://www.precept.org/?p=7794
+04:33:12	Warning: 	File has moved from https://www.precept.org/?p=7794 to https://www.precept.org/2026/07/the-practice-of-prayer-the-rich-delight-of-seeking-him/
+04:33:12	Warning: 	Moved Permanently for https://www.precept.org/?p=7643
+04:33:12	Warning: 	File has moved from https://www.precept.org/?p=7643 to https://www.precept.org/2026/06/how-to-read-the-bible/
+04:33:12	Warning: 	Moved Permanently for https://www.precept.org/?p=7402
+04:33:12	Warning: 	File has moved from https://www.precept.org/?p=7402 to https://www.precept.org/2026/05/how-many-times-did-jesus-say-i-am-in-the-bible/
+04:33:12	Warning: 	Moved Permanently for https://www.precept.org/?p=7199
+04:33:12	Warning: 	File has moved from https://www.precept.org/?p=7199 to https://www.precept.org/2026/04/1-john-bible-study/
+04:34:23	Warning: 	Moved Permanently for https://www.precept.org/?p=8493
+04:34:23	Warning: 	File has moved from https://www.precept.org/?p=8493 to https://www.precept.org/podcast/advent-season-9-preview/
+04:34:23	Warning: 	Moved Permanently for https://www.precept.org/?p=8500
+04:34:23	Warning: 	File has moved from https://www.precept.org/?p=8500 to https://www.precept.org/podcast/ecclesiastes-life-is-a-gift-ecclesiastes-117-1214-s8-e7/
+04:34:23	Warning: 	Moved Permanently for https://www.precept.org/?p=8470
+04:34:23	Warning: 	File has moved from https://www.precept.org/?p=8470 to https://www.precept.org/podcast/ecclesiastes-faithful-in-the-fog-ecclesiastes-1016-116-s8-e6/
+04:34:23	Warning: 	Moved Permanently for https://www.precept.org/?p=8424
+04:34:23	Warning: 	File has moved from https://www.precept.org/?p=8424 to https://www.precept.org/podcast/ecclesiastes-choosing-joy-ecclesiastes-91-10-s8-e5/
+04:34:23	Warning: 	Moved Permanently for https://www.precept.org/?p=8412
+04:34:23	Warning: 	File has moved from https://www.precept.org/?p=8412 to https://www.precept.org/podcast/ecclesiastes-is-life-fair-ecclesiastes-714-18-810-15-s8-e4/
+04:34:23	Warning: 	Moved Permanently for https://www.precept.org/?p=8382
+04:34:23	Warning: 	File has moved from https://www.precept.org/?p=8382 to https://www.precept.org/podcast/ecclesiastes-why-is-more-never-enough-ecclesiastes-51-67-s8-e3/
+04:34:23	Warning: 	Moved Permanently for https://www.precept.org/?p=8335
+04:34:23	Warning: 	File has moved from https://www.precept.org/?p=8335 to https://www.precept.org/podcast/ecclesiastes-what-can-we-actually-control-ecclesiastes-31-43-s8-e2/
+04:35:07	Warning: 	Moved Permanently for https://www.precept.org/?p=3063
+04:35:07	Warning: 	File has moved from https://www.precept.org/?p=3063 to https://www.precept.org/remembering-kay-arthur/
+04:35:10	Warning: 	Moved Permanently for https://www.precept.org/?p=6688
+04:35:10	Warning: 	File has moved from https://www.precept.org/?p=6688 to https://www.precept.org/story/god-used-precept-to-literally-save-my-life-jaynes-story/
+04:35:12	Warning: 	Moved Permanently for https://www.precept.org/?p=5756
+04:35:12	Warning: 	File has moved from https://www.precept.org/?p=5756 to https://www.precept.org/story/from-troubled-to-transformed-in-guatemala-the-impact-of-gods-word-on-generations/
+04:35:12	Warning: 	Moved Permanently for https://www.precept.org/?p=5691
+04:35:12	Warning: 	File has moved from https://www.precept.org/?p=5691 to https://www.precept.org/story/from-doubt-to-devotion-a-husbands-journey-to-true-faith/
+04:36:26	Info: 	Retry after error 500 (Internal Server Error) at link https://www.precept.org/wp-json/wp/v2/posts/8513 (from https://www.precept.org/2026/12/why-prayer-is-indispensable-to-bible-study/)
+04:36:26	Info: 	Retry after error 500 (Internal Server Error) at link https://www.precept.org/wp-json/wp/v2/posts/8367 (from https://www.precept.org/2026/10/how-to-prepare-your-heart-for-advent-through-scripture/)
+04:36:28	Warning: 	Moved Permanently for https://www.precept.org/?p=6349
+04:36:28	Warning: 	File has moved from https://www.precept.org/?p=6349 to https://www.precept.org/updates/precept-successfully-sells-chattanooga-campus/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1964
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1964 to https://www.precept.org/updates/introducing-precepts-new-look/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=2206
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=2206 to https://www.precept.org/updates/the-next-50-years/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/leaders/young-leaders/
+04:36:30	Warning: 	File has moved from https://www.precept.org/leaders/young-leaders/ to https://www.precept.org/updates/teen-ministry/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=3884
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=3884 to https://www.precept.org/updates/teen-ministry/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=900
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=900 to https://www.precept.org/download/genesis/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=588
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=588 to https://www.precept.org/download/exodus/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=590
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=590 to https://www.precept.org/download/leviticus/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=592
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=592 to https://www.precept.org/download/numbers/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=594
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=594 to https://www.precept.org/download/deuteronomy/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=596
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=596 to https://www.precept.org/download/joshua/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=598
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=598 to https://www.precept.org/download/judges/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=600
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=600 to https://www.precept.org/download/ruth/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=602
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=602 to https://www.precept.org/download/1-samuel/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=604
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=604 to https://www.precept.org/download/2-samuel-1-chronicles/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=909
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=909 to https://www.precept.org/download/kings-and-prophets/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=614
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=614 to https://www.precept.org/download/ezra-haggai/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=616
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=616 to https://www.precept.org/download/nehemiah/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=618
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=618 to https://www.precept.org/download/esther/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=3524
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=3524 to https://www.precept.org/download/job/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=4937
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=4937 to https://www.precept.org/download/psalms/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=2803
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=2803 to https://www.precept.org/download/ecclesiastes/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=942
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=942 to https://www.precept.org/download/isaiah/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=962
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=962 to https://www.precept.org/download/jeremiah/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=964
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=964 to https://www.precept.org/download/lamentations/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=965
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=965 to https://www.precept.org/download/ezekiel/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=967
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=967 to https://www.precept.org/download/daniel/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=969
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=969 to https://www.precept.org/download/zechariah/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=970
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=970 to https://www.precept.org/download/malachi/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=971
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=971 to https://www.precept.org/download/matthew/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=973
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=973 to https://www.precept.org/download/mark/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=974
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=974 to https://www.precept.org/download/luke/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=976
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=976 to https://www.precept.org/download/john/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=979
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=979 to https://www.precept.org/download/acts/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=981
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=981 to https://www.precept.org/download/romans/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1002
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1002 to https://www.precept.org/download/1-corinthians/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1003
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1003 to https://www.precept.org/download/2-corinthians/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1004
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1004 to https://www.precept.org/download/galatians/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1005
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1005 to https://www.precept.org/download/ephesians/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1006
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1006 to https://www.precept.org/download/philippians/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1007
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1007 to https://www.precept.org/download/colossians-philemon/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1008
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1008 to https://www.precept.org/download/1-thessalonians/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1009
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1009 to https://www.precept.org/download/2-thessalonians/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1010
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1010 to https://www.precept.org/download/1-timothy/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1011
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1011 to https://www.precept.org/download/2-timothy/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1012
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1012 to https://www.precept.org/download/titus/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1016
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1016 to https://www.precept.org/download/hebrews/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1013
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1013 to https://www.precept.org/download/james/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1019
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1019 to https://www.precept.org/download/1-peter/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1020
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1020 to https://www.precept.org/download/2-peter/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1021
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1021 to https://www.precept.org/download/1-john-2-john-3-john/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1022
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1022 to https://www.precept.org/download/jude/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1023
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1023 to https://www.precept.org/download/revelation/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1034
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1034 to https://www.precept.org/download/covenant/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1036
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1036 to https://www.precept.org/download/sermon-on-the-mount/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=1037
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=1037 to https://www.precept.org/download/spiritual-gifts/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=3701
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=3701 to https://www.precept.org/download/marriage-song-of-solomon/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=2179
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=2179 to https://www.precept.org/free-study-resources/how-to-win-spiritual-battles/
+04:36:30	Warning: 	Moved Permanently for https://www.precept.org/?p=2192
+04:36:30	Warning: 	File has moved from https://www.precept.org/?p=2192 to https://www.precept.org/free-study-resources/what-does-it-mean-to-know-god/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6006
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6006 to https://www.precept.org/free-study-resources/how-to-pray-like-jesus/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6328
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6328 to https://www.precept.org/free-study-resources/how-to-find-new-life-in-christ/
+04:36:33	Warning: 	Found for https://www.precept.org/group-leaders/welcome/
+04:36:33	Warning: 	File has moved from https://www.precept.org/group-leaders/welcome/ to /account
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=3206
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=3206 to https://www.precept.org/access/leader-manual/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=7141
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=7141 to https://www.precept.org/2026/03/rediscover-the-power-of-prayer/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=7073
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=7073 to https://www.precept.org/2026/02/30-day-bible-reading-plan-to-build-a-bible-study-habit-in-2026/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6864
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6864 to https://www.precept.org/2025/11/advent-bible-reading-plan-for-2025/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6759
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6759 to https://www.precept.org/2025/10/precept-history/
+04:36:33	Error: 	"Not Found" (404) at link https://www.precept.org/story/faith-under-fire-bringing-gods-word-to-the-growing-underground-church-in-morocco/ (from https://www.precept.org/2025/10/precept-history/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Isaiah.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6534
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6534 to https://www.precept.org/2025/08/prophetic-books/
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Jeremiah.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Lamentations.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Ezekial.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Daniel.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Hosea.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Joel.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Amos.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Obadiah.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Jonah.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Micah.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Nahum.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Habbakuk.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Zephaniah.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/07/August-Blog-Haggai.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Zechariah.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Malachi.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Error: 	"Unknown site" (404) at link https://marketing2-preceptorg.pantheonsite.io/wp-content/uploads/2025/08/August-Blog-Revelation.jpg (from https://www.precept.org/2025/08/prophetic-books/)
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6258
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6258 to https://www.precept.org/2025/06/in-the-beginning-why-studying-genesis-lays-a-vital-foundation-for-your-faith/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6206
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6206 to https://www.precept.org/2025/05/14-day-prayer-challenge-trusting-god-at-all-times/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6141
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6141 to https://www.precept.org/2025/04/how-bible-study-revives-our-souls/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6137
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6137 to https://www.precept.org/2025/04/can-we-really-lean-on-gods-promises-uncovering-the-faithful-heart-of-god-in-prayer/
+04:36:33	Warning: 	Moved Permanently for https://www.precept.org/?p=6000
+04:36:33	Warning: 	File has moved from https://www.precept.org/?p=6000 to https://www.precept.org/2025/04/how-to-memorize-scripture-3-tools-to-get-started/
+04:36:33	Info: 	Retry after error 500 (Internal Server Error) at link https://www.precept.org/category/uncategorized/feed/ (from https://www.precept.org/category/uncategorized/)
+04:36:34	Warning: 	Moved Permanently for https://www.precept.org/?p=7132
+04:36:34	Warning: 	File has moved from https://www.precept.org/?p=7132 to https://www.precept.org/podcast/no-more-shadows/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5930
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5930 to https://www.precept.org/2025/03/beyond-bible-study-why-living-out-scripture-matters/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5906
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5906 to https://www.precept.org/2025/02/3-practical-reasons-why-knowing-god-through-his-word-matters/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5908
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5908 to https://www.precept.org/2025/02/what-does-the-bible-say-about-fear-and-how-to-overcome-it/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5861
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5861 to https://www.precept.org/2025/01/how-to-study-the-bible-for-yourself-a-step-by-step-guide/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5856
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5856 to https://www.precept.org/2025/01/how-to-create-healthy-grace-filled-bible-study-habits/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5618
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5618 to https://www.precept.org/2024/10/how-to-lead-a-know-god-deeply-bible-study/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5609
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5609 to https://www.precept.org/2024/10/our-father-fostering-intimacy-with-god-through-prayer/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5598
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5598 to https://www.precept.org/2024/10/the-true-meaning-of-prayer/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5376
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5376 to https://www.precept.org/2024/04/covenants-in-the-bible/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=5336
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=5336 to https://www.precept.org/2024/03/how-to-prepare-your-heart-for-holy-week/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=8310
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=8310 to https://www.precept.org/podcast/ecclesiastes-is-life-meaningless-ecclesiastes-112-211-s8-e1/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=8272
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=8272 to https://www.precept.org/podcast/ecclesiastes-season-8-preview/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=8234
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=8234 to https://www.precept.org/podcast/sermon-on-the-mount-a-call-to-action-matthew-713-29-s7-e6/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=8193
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=8193 to https://www.precept.org/podcast/sermon-on-the-mount-planks-and-prayers-matthew-71-12-s7-e5/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=8171
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=8171 to https://www.precept.org/podcast/sermon-on-the-mount-a-life-of-light-matthew-619-34-s7-e4/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=8117
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=8117 to https://www.precept.org/podcast/a-kingdom-of-authenticity-matthew-61-18-s7-e3/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=8092
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=8092 to https://www.precept.org/podcast/sermon-on-the-mount-the-heart-of-the-law-matthew-517-48-s7-e2/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=8050
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=8050 to https://www.precept.org/podcast/sermon-on-the-mount-what-does-it-mean-to-be-blessed-matthew-51-16-s7-e1/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=7815
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=7815 to https://www.precept.org/podcast/sermon-on-the-mount-season-7-preview/
+04:37:08	Warning: 	Moved Permanently for https://www.precept.org/?p=7825
+04:37:08	Warning: 	File has moved from https://www.precept.org/?p=7825 to https://www.precept.org/podcast/names-of-god-jehovah-jireh/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7823
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7823 to https://www.precept.org/podcast/names-of-god-el-shaddai/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7821
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7821 to https://www.precept.org/podcast/names-of-god-el-roi/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7819
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7819 to https://www.precept.org/podcast/names-of-god-adonai/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7798
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7798 to https://www.precept.org/podcast/names-of-god-yhwh/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7554
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7554 to https://www.precept.org/podcast/i-am-the-vine/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7552
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7552 to https://www.precept.org/podcast/i-am-the-way-the-truth-and-the-life/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7550
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7550 to https://www.precept.org/podcast/i-am-the-resurrection-and-the-life/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7548
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7548 to https://www.precept.org/podcast/i-am-the-door-of-the-sheep-the-good-shepherd/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7546
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7546 to https://www.precept.org/podcast/i-am-the-light-of-the-world/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=7534
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=7534 to https://www.precept.org/podcast/i-am-the-bread-of-life/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=6237
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=6237 to https://www.precept.org/remembering-kay-arthur/memorial-service/
+04:37:37	Warning: 	Moved Permanently for https://www.precept.org/?p=5567
+04:37:37	Warning: 	File has moved from https://www.precept.org/?p=5567 to https://www.precept.org/story/when-pastors-rip-up-scripture-merrys-story/
+04:38:09	Warning: 	Moved Permanently for https://www.precept.org/?p=789
+04:38:09	Warning: 	File has moved from https://www.precept.org/?p=789 to https://www.precept.org/story/nepal-eyes-opened-to-gods-word/
+04:39:05	Warning: 	Moved Permanently for https://www.precept.org/?p=5563
+04:39:05	Warning: 	File has moved from https://www.precept.org/?p=5563 to https://www.precept.org/story/latin-tattoos-and-the-image-of-god-bryces-story/
+04:39:05	Warning: 	Moved Permanently for https://www.precept.org/?p=5552
+04:39:05	Warning: 	File has moved from https://www.precept.org/?p=5552 to https://www.precept.org/story/a-life-transformed-by-gods-word-denises-30-year-journey-with-precept/
+04:39:05	Warning: 	Moved Permanently for https://www.precept.org/?p=4900
+04:39:05	Warning: 	File has moved from https://www.precept.org/?p=4900 to https://www.precept.org/story/taraba-open-doors-for-ministry/
+04:39:05	Warning: 	Moved Permanently for https://www.precept.org/?p=4771
+04:39:05	Warning: 	File has moved from https://www.precept.org/?p=4771 to https://www.precept.org/story/united-kingdom-life-changing-intimacy-with-god/
+04:39:05	Warning: 	Moved Permanently for https://www.precept.org/?p=4711
+04:39:05	Warning: 	File has moved from https://www.precept.org/?p=4711 to https://www.precept.org/story/ukraine-god-is-on-the-move/
+04:39:05	Warning: 	Moved Permanently for https://www.precept.org/?p=4601
+04:39:05	Warning: 	File has moved from https://www.precept.org/?p=4601 to https://www.precept.org/story/peru-youre-making-an-eternal-difference/
+04:39:33	Error: 	"Internal Server Error" (500) after 2 retries at link https://www.precept.org/wp-json/wp/v2/posts/8513 (from https://www.precept.org/2026/12/why-prayer-is-indispensable-to-bible-study/)
+04:39:33	Error: 	"Internal Server Error" (500) after 2 retries at link https://www.precept.org/wp-json/wp/v2/posts/8367 (from https://www.precept.org/2026/10/how-to-prepare-your-heart-for-advent-through-scripture/)
+04:39:33	Warning: 	Moved Permanently for https://www.precept.org/?p=5267
+04:39:33	Warning: 	File has moved from https://www.precept.org/?p=5267 to https://www.precept.org/lp/precept-moving/
+04:39:33	Warning: 	Moved Permanently for https://www.precept.org/?p=3233
+04:39:33	Warning: 	File has moved from https://www.precept.org/?p=3233 to https://www.precept.org/access/hope-study/
+04:39:33	Warning: 	Link https://www.precept.org/account/ not scanned (follow robots meta tag)
+04:39:33	Error: 	"Internal Server Error" (500) after 2 retries at link https://www.precept.org/category/uncategorized/feed/ (from https://www.precept.org/category/uncategorized/)
+04:39:40	Warning: 	Moved Permanently for https://www.precept.org/?p=5315
+04:39:40	Warning: 	File has moved from https://www.precept.org/?p=5315 to https://www.precept.org/2024/02/how-to-become-bible-study-leader/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=5115
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=5115 to https://www.precept.org/2023/11/3-ways-give-thanks-through-trials/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=5103
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=5103 to https://www.precept.org/2023/10/3-reasons-to-study-the-psalms/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=4983
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=4983 to https://www.precept.org/2023/08/how-to-lead-bible-study-discussion-3-easy-steps/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=4950
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=4950 to https://www.precept.org/2023/07/3-habits-to-transform-your-bible-study-discussions/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=4809
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=4809 to https://www.precept.org/2023/05/7-basic-principles-of-biblical-interpretation/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=4787
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=4787 to https://www.precept.org/2023/04/how-to-study-your-bible-observation/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=4737
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=4737 to https://www.precept.org/2023/03/how-to-study-your-bible/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=4662
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=4662 to https://www.precept.org/2023/02/what-is-inductive-bible-study/
+04:39:43	Warning: 	Moved Permanently for https://www.precept.org/?p=3549
+04:39:43	Warning: 	File has moved from https://www.precept.org/?p=3549 to https://www.precept.org/2021/08/7-reasons-you-should-lead-in-and-out/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7169
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7169 to https://www.precept.org/podcast/what-do-you-know/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7167
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7167 to https://www.precept.org/podcast/abiding-love/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7165
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7165 to https://www.precept.org/podcast/love-is-a-verb/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7163
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7163 to https://www.precept.org/podcast/do-christians-sin/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7161
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7161 to https://www.precept.org/podcast/antichrists-and-abiding/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7153
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7153 to https://www.precept.org/podcast/the-light-of-love/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7078
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7078 to https://www.precept.org/podcast/sacred-rhythms-bonus-episode/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7041
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7041 to https://www.precept.org/podcast/rhythms-of-mission/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7039
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7039 to https://www.precept.org/podcast/rhythms-of-community/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=4522
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=4522 to https://www.precept.org/story/trusting-god-even-in-trials/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=4433
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=4433 to https://www.precept.org/story/uk-hope-anchored-in-truth/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=4269
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=4269 to https://www.precept.org/story/africa-joy-and-hope-in-the-word/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=4168
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=4168 to https://www.precept.org/story/latin-america-change-through-community/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=4126
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=4126 to https://www.precept.org/story/eastern-europe-transformed-by-scripture/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=3965
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=3965 to https://www.precept.org/story/africa-a-multiplying-impact/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=3599
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=3599 to https://www.precept.org/story/peru-strength-through-anything/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=3083
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=3083 to https://www.precept.org/story/boot-camp-next-generation-next-leaders/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/leaders/young-leaders/equip/
+04:39:44	Warning: 	File has moved from https://www.precept.org/leaders/young-leaders/equip/ to https://www.precept.org/leaders/young-leaders/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=2976
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=2976 to https://www.precept.org/story/africa-when-students-become-leaders/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=2938
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=2938 to https://www.precept.org/story/south-asia-staying-faithful-in-the-struggle/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6960
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6960 to https://www.precept.org/podcast/the-light-has-come-responding-to-immanuel/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6958
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6958 to https://www.precept.org/podcast/what-immanuel-meant-to-israel-and-how-we-can-trust-jesus-today/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6764
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6764 to https://www.precept.org/podcast/jesus-prayer-in-gethsemane/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6744
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6744 to https://www.precept.org/podcast/praying-with-insight-and-authenticity/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6731
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6731 to https://www.precept.org/podcast/how-to-pray-for-unity/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6685
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6685 to https://www.precept.org/podcast/praying-for-others-spiritual-well-being/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6668
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6668 to https://www.precept.org/podcast/rhythms-of-prayer/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6589
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6589 to https://www.precept.org/podcast/understanding-the-lords-prayer/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6568
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6568 to https://www.precept.org/podcast/know-god-deeply-season-1-preview/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6884
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6884 to https://www.precept.org/podcast/how-to-rejoice-even-in-the-ruins/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6878
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6878 to https://www.precept.org/podcast/trusting-gods-sovereignty-in-lifes-storms/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6867
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6867 to https://www.precept.org/podcast/is-justice-worth-waiting-for/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6849
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6849 to https://www.precept.org/podcast/when-gods-ways-offend-our-sense-of-right/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6832
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6832 to https://www.precept.org/podcast/prayers-we-wish-god-didnt-answer/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6818
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6818 to https://www.precept.org/podcast/when-gods-silence-is-loud/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6816
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6816 to https://www.precept.org/podcast/why-you-should-study-the-book-of-habakkuk/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6784
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6784 to https://www.precept.org/podcast/know-god-deeply-season-2-preview/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7032
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7032 to https://www.precept.org/podcast/rhythms-of-spiritual-formation/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=7013
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=7013 to https://www.precept.org/podcast/rhythms-of-connection-with-god/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=6998
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=6998 to https://www.precept.org/podcast/rhythms-of-stillness/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=2733
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=2733 to https://www.precept.org/story/radus-story-the-impact-of-one-leader/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=2621
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=2621 to https://www.precept.org/story/south-america-go-therefore-and-make-disciples/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=2296
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=2296 to https://www.precept.org/story/serving-god-in-a-pandemic/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=497
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=497 to https://www.precept.org/story/gods-word-is-transforming-lives/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=785
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=785 to https://www.precept.org/story/your-gifts-at-work-imvepi-refugee-camp/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=802
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=802 to https://www.precept.org/story/romania-reaching-widows-with-gods-word/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=787
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=787 to https://www.precept.org/story/africa-responding-to-gods-truth/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=790
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=790 to https://www.precept.org/story/ygaw-teresa/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=801
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=801 to https://www.precept.org/story/farhan-disciple-refugees/
+04:39:44	Error: 	"Not Found" (404) at link https://www.precept.org/wp-content/uploads/2018/05/DSC03149-2.jpg (from https://www.precept.org/story/farhan-disciple-refugees/)
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=783
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=783 to https://www.precept.org/2018/12/it-was-a-list/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=780
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=780 to https://www.precept.org/2018/05/bible-study-leader-training-reflection/
+04:39:44	Warning: 	Moved Permanently for https://www.precept.org/?p=4703
+04:39:44	Warning: 	File has moved from https://www.precept.org/?p=4703 to https://www.precept.org/leaders/leader-training/online/level-4-5/
+04:39:47	Warning: 	Moved Permanently for https://www.precept.org/?p=3008
+04:39:47	Warning: 	File has moved from https://www.precept.org/?p=3008 to https://www.precept.org/leaders/registration/
+
+HTTrack Website Copier/3.52-0 mirror complete in 16 minutes 37 seconds : 2641 links scanned, 2352 files written (552015515 bytes overall) [491063581 bytes received at 492541 bytes/sec], 107265242 bytes transferred using HTTP compression in 1391 files, ratio 36%, 39.9 requests per connection
+(42 errors, 478 warnings, 6 messages)

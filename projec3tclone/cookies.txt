@@ -1,0 +1,11 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+.app.box.com	TRUE	/	TRUE	1798190598	bv	EG-50871
+.app.box.com	TRUE	/	TRUE	1829121798	cn	33
+#HttpOnly_.app.box.com	TRUE	/	TRUE	0	z	9shge2doohg4jaos1503p7ti4r
+#HttpOnly_.box.com	TRUE	/	TRUE	0	box_ext_http_referrer	https%3A%2F%2Fwww.precept.org%2F
+.box.com	TRUE	/	TRUE	1829121806	box_visitor_id	6b24fb86868623.93211292
+.box.com	TRUE	/	TRUE	0	site_preference	desktop
+#HttpOnly_www.precept.org	FALSE	/	TRUE	0	wordpress_test_cookie	WP%20Cookie%20check
+#HttpOnly_www.precept.org	FALSE	/	FALSE	1797589457	auth0_state	eyJpbnRlcmltIjpmYWxzZSwibm9uY2UiOiJkYjYyMTE0OTdlMGU2M2FiNmVlMmYxYjMxYzcyYTJiM2JmMDIyYWM3ZjdjNDZjYmYxZWY0NDU2NjMzYTMxNmUwIiwicmVkaXJlY3RfdG8iOiJcL2dyb3VwLWxlYWRlcnNcL2Rhc2hib2FyZFwvIn0%3D
+#HttpOnly_www.precept.org	FALSE	/	FALSE	1797589457	auth0_nonce	845c2739d35db05d13dce36d55c26522f7af4a3f7b7c6c8a74b7f8ad8e9d93c0
