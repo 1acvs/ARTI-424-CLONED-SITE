@@ -37,9 +37,7 @@ input[type="submit"],input[type="button"],input[type="checkbox"],input[type="rad
 }
 
 /* Pause/Play control added by a11y.js for auto-playing background video (2.2.2) */
-.a11y-video-toggle{position:absolute;right:1rem;bottom:1rem;z-index:30;min-width:44px;min-height:44px;
-  padding:.5rem .9rem;border:2px solid #fff;border-radius:999px;background:#1a1a1a;color:#fff;
-  font:500 14px/1 inherit;cursor:pointer}
+.a11y-video-toggle{position:relative;display:block;margin:.5rem 1rem;z-index:1;min-width:44px;min-height:44px;padding:.5rem 1rem;border:2px solid #fff;border-radius:999px;background:#1a1a1a;color:#fff;font:500 14px/1 inherit;cursor:pointer}
 .a11y-video-toggle:hover{background:#000}
 
 /* ---------------------------------------------------------------------
@@ -93,3 +91,12 @@ footer li a,footer p a{display:inline-block}
 .text-3xl>a.transition-all,.lg\:text-3xl>a.transition-all,a[href^="mailto:"],a[href^="tel:"]{display:inline-block;min-height:24px}
 .text-red-500{color:#c53030}
 .hover\:text-red-400:hover{color:#9b2c2c}
+
+/* Team cards (people grid): white text on the old peach/teal tab was 2.4:1 and 3.1:1 */
+.people_grid li:nth-child(4n+2) .h-2,.people_grid li:nth-child(4n+2) .mobile-person-name,.people_grid li:nth-child(4n+2) .person-details{background-color:#9e512c}
+.people_grid li:nth-child(4n+3) .h-2,.people_grid li:nth-child(4n+3) .mobile-person-name,.people_grid li:nth-child(4n+3) .person-details{background-color:#547474}
+
+/* 2.4.11 Focus Not Obscured: keep keyboard-focused items clear of the fixed header and bottom banners */
+html{scroll-padding-top:8rem;scroll-padding-bottom:9rem}
+/* about-page section dots were underneath the hero text block */
+#on-page-nav{z-index:30}
