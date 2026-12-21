@@ -39,14 +39,16 @@
   function initVideos() {
     document.querySelectorAll('video[autoplay], video[loop]').forEach(function (v) {
       var host = v.parentElement; if (!host) return;
-      if (window.getComputedStyle(host).position === 'static') host.style.position = 'relative';
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'a11y-video-toggle';
       function label() { b.textContent = v.paused ? 'Play background video' : 'Pause background video'; }
       b.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } label(); });
       v.addEventListener('play', label); v.addEventListener('pause', label);
       if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
-      label(); host.appendChild(b);
+      label();
+      /* sits below the hero (not over it) so it can never cover a button or link */
+      if (v.offsetParent === null) return;
+      host.insertAdjacentElement('afterend', b);
       v.setAttribute('aria-hidden', 'true'); v.setAttribute('tabindex', '-1');
     });
   }
@@ -99,6 +101,43 @@
       .observe(document.body, { childList: true, subtree: true });
   }
 
-  function init() { watchDom(); initMobileMenu(); initSubmenus(); initVideos(); nameCarouselControls(); }
+  /* 2.1.1 Keyboard: the header search icon and its close "X" were click-only <div>s.
+     Make them real buttons, and keep the collapsed search field out of the tab order. */
+  function activateOnKey(el) {
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
+    });
+  }
+  function initHeaderSearch() {
+    var form = document.getElementById('searchform');
+    if (!form) return;
+    var opener = form.querySelector('.header-search__open');
+    var closer = form.querySelector('.header-search__close');
+    var input = form.querySelector('input[type="text"], input[type="search"]');
+    if (!opener || !closer || !input) return;
+    opener.setAttribute('role', 'button'); opener.setAttribute('tabindex', '0');
+    opener.setAttribute('aria-label', 'Open search'); opener.setAttribute('aria-expanded', 'false');
+    closer.setAttribute('role', 'button'); closer.setAttribute('aria-label', 'Close search');
+    input.setAttribute('tabindex', '-1'); closer.setAttribute('tabindex', '-1');
+    function setOpen(open) {
+      opener.setAttribute('aria-expanded', open ? 'true' : 'false');
+      input.setAttribute('tabindex', open ? '0' : '-1');
+      closer.setAttribute('tabindex', open ? '0' : '-1');
+    }
+    activateOnKey(opener); activateOnKey(closer);
+    opener.addEventListener('click', function () { setOpen(true); setTimeout(function () { input.focus(); }, 80); });
+    closer.addEventListener('click', function () { setOpen(false); });
+    input.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closer.click(); opener.focus(); } });
+  }
+
+  /* 2.1.1 Keyboard: group-finder filter toggles were click-only too */
+  function initFilterToggles() {
+    document.querySelectorAll('.find-summary, #find-filters-toggle').forEach(function (el) {
+      if (el.tagName === 'A' || el.tagName === 'BUTTON' || el.hasAttribute('role')) return;
+      el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0'); activateOnKey(el);
+    });
+  }
+
+  function init() { initHeaderSearch(); initFilterToggles(); watchDom(); initMobileMenu(); initSubmenus(); initVideos(); nameCarouselControls(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
